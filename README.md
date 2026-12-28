@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @subidkumar
 - 👀 I’m interested in Data Science and Web application development
 - 🌱 I’m currently learning Computer science and engineering 
-- 💞️ I’m looking to collaborate for upbringing of technology
+- I’m looking to collaborate for upbringing of technology
 - 📫 How to reach me subid.11903905@lpu.in
 
 <!---
